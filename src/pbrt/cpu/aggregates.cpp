@@ -25,6 +25,10 @@ STAT_RATIO("BVH/Primitives per leaf node", totalPrimitives, totalLeafNodes);
 STAT_COUNTER("BVH/Interior nodes", interiorNodes);
 STAT_COUNTER("BVH/Leaf nodes", leafNodes);
 STAT_PIXEL_COUNTER("BVH/Nodes visited", bvhNodesVisited);
+STAT_INT_DISTRIBUTION("BVH/Nodes visited per ray", bvhNodesPerRay);
+STAT_INT_DISTRIBUTION("BVH/Nodes tests per ray", bvhPrimTestsPerRay);
+STAT_INT_DISTRIBUTION("BVH/Nodes visited per shadow ray", bvhNodesPerShadowRay);
+STAT_INT_DISTRIBUTION("BVH/Nodes tests per shadow ray", bvhPrimTestsPerShadowRay);
 
 // MortonPrimitive Definition
 struct MortonPrimitive {
@@ -537,6 +541,7 @@ pstd::optional<ShapeIntersection> BVHAggregate::Intersect(const Ray &ray,
     int toVisitOffset = 0, currentNodeIndex = 0;
     int nodesToVisit[64];
     int nodesVisited = 0;
+    int primTests = 0;
     while (true) {
         ++nodesVisited;
         const LinearBVHNode *node = &nodes[currentNodeIndex];
@@ -546,6 +551,7 @@ pstd::optional<ShapeIntersection> BVHAggregate::Intersect(const Ray &ray,
                 // Intersect ray with primitives in leaf BVH node
                 for (int i = 0; i < node->nPrimitives; ++i) {
                     // Check for intersection with primitive in BVH node
+                    ++primTests;
                     pstd::optional<ShapeIntersection> primSi =
                         primitives[node->primitivesOffset + i].Intersect(ray, tMax);
                     if (primSi) {
@@ -575,6 +581,8 @@ pstd::optional<ShapeIntersection> BVHAggregate::Intersect(const Ray &ray,
     }
 
     bvhNodesVisited += nodesVisited;
+    bvhNodesPerRay << nodesVisited;
+    bvhPrimTestsPerRay << primTests;
     return si;
 }
 
@@ -587,6 +595,7 @@ bool BVHAggregate::IntersectP(const Ray &ray, Float tMax) const {
     int nodesToVisit[64];
     int toVisitOffset = 0, currentNodeIndex = 0;
     int nodesVisited = 0;
+    int primTests = 0;
 
     while (true) {
         ++nodesVisited;
@@ -595,8 +604,11 @@ bool BVHAggregate::IntersectP(const Ray &ray, Float tMax) const {
             // Process BVH node _node_ for traversal
             if (node->nPrimitives > 0) {
                 for (int i = 0; i < node->nPrimitives; ++i) {
+                    ++primTests;
                     if (primitives[node->primitivesOffset + i].IntersectP(ray, tMax)) {
                         bvhNodesVisited += nodesVisited;
+                        bvhNodesPerShadowRay << nodesVisited;
+                        bvhPrimTestsPerShadowRay << primTests;
                         return true;
                     }
                 }
@@ -620,6 +632,8 @@ bool BVHAggregate::IntersectP(const Ray &ray, Float tMax) const {
         }
     }
     bvhNodesVisited += nodesVisited;
+    bvhNodesPerShadowRay << nodesVisited;
+    bvhPrimTestsPerShadowRay << primTests;
     return false;
 }
 
