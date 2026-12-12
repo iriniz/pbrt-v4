@@ -1,0 +1,34 @@
+camera
+LookAt 400 500 00
+
+Statistics:
+  BVH
+    Interior nodes                                                  64891
+    Leaf nodes                                                      64892
+    Nodes visited                                                24284510
+    Nodes tests per ray                                             1.361 avg [range 0 - 65]
+    Nodes visited per ray                                           14.069 avg [range 5 - 381]
+    Primitives per leaf node                         66533 /        64892 (1.03x)
+  Geometry
+    Spheres                                                             2
+    Buffer cache hits                                    4 /           12 (33.33%)
+    Triangles per mesh                               66532 /            4 (16633.00x)
+  Integrator
+    Camera rays traced                                             490000
+    Surface interactions                                           654150
+  Intersections
+    Regular ray intersection tests                                1726106
+    Ray-Triangle intersection tests                 699171 /      1747851 (0.40x)
+  Memory
+    BVH                                                              4.47 MiB
+    Film pixels                                                     26.17 MiB
+    Light BVH                                                        0.07 kB
+    Primitives                                                       1.02 MiB
+    Redundant vertex and index buffers                             587.90 kB
+    Tokenizer buffers                                              561.33 kB
+    Triangles                                                      520.03 kB
+    Unreported / unused                                             59.08 MiB
+  Scene
+    AreaLights                                                          1
+    Lights                                                              1
+    Materials                                                           5
