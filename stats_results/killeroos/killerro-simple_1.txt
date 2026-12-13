@@ -1,6 +1,6 @@
 camera
 LookAt 400 20 30
-
+render time: (0.2s)
 Statistics:
   BVH
     Interior nodes                                                  64891

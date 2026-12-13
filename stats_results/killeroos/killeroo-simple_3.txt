@@ -1,5 +1,5 @@
 LookAt 200 150 300
-
+render time: (0.2s)  
 Statistics:
   BVH
     Interior nodes                                                  64891

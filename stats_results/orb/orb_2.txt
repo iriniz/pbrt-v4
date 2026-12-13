@@ -1,23 +1,24 @@
 LookAt 0.0 0.1 -0.4
+run time: (2.1s)   
 Statistics:
   BVH
-    Interior nodes                                                 553628
-    Leaf nodes                                                     553629
-    Nodes visited                                                15668554
-    Nodes tests per ray                                             0.172 avg [range 0 - 54]
-    Nodes visited per ray                                           10.121 avg [range 1 - 251]
-    Primitives per leaf node                        597810 /       553629 (1.08x)
+    Interior nodes                                                 553882
+    Leaf nodes                                                     553883
+    Nodes visited                                               348126156
+    Nodes tests per ray                                             4.384 avg [range 0 - 259]
+    Nodes visited per ray                                           73.967 avg [range 7 - 759]
+    Primitives per leaf node                        597810 /       553883 (1.08x)
   Geometry
     Buffer cache hits                                    2 /           24 (8.33%)
     Triangles per mesh                              597812 /            8 (74726.50x)
   Integrator
     Camera rays traced                                            1440000
-    Surface interactions                                           106587
+    Surface interactions                                          2502049
   Intersections
-    Regular ray intersection tests                                1548170
-    Ray-Triangle intersection tests                 106738 /       266968 (0.40x)
+    Regular ray intersection tests                                4706490
+    Ray-Triangle intersection tests                3233285 /     20633378 (0.16x)
   Memory
-    BVH                                                             38.35 MiB
+    BVH                                                             38.37 MiB
     Film pixels                                                     76.90 MiB
     Image maps                                                       1.33 MiB
     Light BVH                                                        0.14 kB
@@ -26,7 +27,7 @@ Statistics:
     Redundant vertex and index buffers                               0.07 kB
     Tokenizer buffers                                                9.29 MiB
     Triangles                                                        4.56 MiB
-    Unreported / unused                                            151.67 MiB
+    Unreported / unused                                            135.42 MiB
   Scene
     AreaLights                                                          2
     Lights                                                              2

@@ -1,0 +1,37 @@
+render time: 44.6s
+
+Statistics:
+  BVH
+    Interior nodes                                               54854102
+    Leaf nodes                                                   54854109
+    Nodes visited                                              2738885855
+    Nodes tests per ray                                             42.821 avg [range 0 - 2510]
+    Nodes visited per ray                                           122.663 avg [range 1 - 7077]
+    Primitives per leaf node                      58383462 /     54854109 (1.06x)
+  Geometry
+    Triangles added from displacement mapping                    33651010
+    Buffer cache hits                                 1273 /         3757 (33.88%)
+    Bilinear patches per mesh                            3 /            3 (1.00x)
+    Triangles per mesh                            58383405 /          944 (61846.83x)
+  Integrator
+    Camera rays traced                                            4687500
+    Surface interactions                                         11314477
+    Volume interactions                                            110382
+  Intersections
+    Regular ray intersection tests                               20467013
+    Ray-Triangle intersection tests               23776116 /    954109040 (0.02x)
+  Memory
+    BVH                                                              3.70 GiB
+    Bilinear patches                                                 0.22 kB
+    Film pixels                                                    858.31 MiB
+    Image maps                                                       1.81 GiB
+    Light BVH                                                        0.06 kB
+    Primitives                                                     955.31 MiB
+    Redundant vertex and index buffers                             210.46 MiB
+    Tokenizer buffers                                                1.03 MiB
+    Triangles                                                      445.49 MiB
+  Scene
+    Lights                                                              2
+    Materials                                                         261
+    Object instances created                                            6
+    Textures                                                          412

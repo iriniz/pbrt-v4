@@ -1,3 +1,4 @@
+render time: (22.8s) 
 Statistics:
   BVH
     Interior nodes                                               54838773
