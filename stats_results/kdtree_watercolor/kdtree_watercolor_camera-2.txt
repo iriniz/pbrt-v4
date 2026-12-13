@@ -1,0 +1,39 @@
+Statistics:
+  BVH
+    Interior nodes                                               33448716
+    Leaf nodes                                                   33448722
+    Nodes visited                                              1876357353
+    Nodes tests per ray                                             0.703 avg [range 0 - 148]
+    Nodes visited per ray                                           14.891 avg [range 1 - 2055]
+    Primitives per leaf node                      33949988 /     33448722 (1.01x)
+  Geometry
+    Triangles added from displacement mapping                    33651010
+    Buffer cache hits                                 1273 /         3757 (33.88%)
+    Bilinear patches per mesh                            3 /            3 (1.00x)
+    Triangles per mesh                            58383405 /          944 (61846.83x)
+  Integrator
+    Camera rays traced                                           75000000
+    Surface interactions                                        181178300
+    Volume interactions                                           1765526
+  Intersections
+    Regular ray intersection tests                              327157924
+    Ray-Triangle intersection tests              492727260 /  71235623201 (0.01x)
+  Kd-Tree
+    Nodes visited                                             27336459522
+    Nodes tests per ray                                             217.865 avg [range 0 - 59823]
+    Nodes visited per ray                                           83.558 avg [range 8 - 14591]
+  Memory
+    BVH                                                              2.25 GiB
+    Bilinear patches                                                 0.22 kB
+    Film pixels                                                    858.31 MiB
+    Image maps                                                       1.81 GiB
+    Light BVH                                                        0.06 kB
+    Primitives                                                     955.31 MiB
+    Redundant vertex and index buffers                             210.46 MiB
+    Triangles                                                      445.49 MiB
+    Unreported / unused                                              6.06 GiB
+  Scene
+    Lights                                                              2
+    Materials                                                         261
+    Object instances created                                            6
+    Textures                                                          412

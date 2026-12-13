@@ -1,0 +1,29 @@
+camera
+LookAt 400 500 00
+
+Statistics:
+  Geometry
+    Spheres                                                             2
+    Buffer cache hits                                    4 /           12 (33.33%)
+    Triangles per mesh                               66532 /            4 (16633.00x)
+  Integrator
+    Camera rays traced                                          125440000
+    Surface interactions                                        167399935
+  Intersections
+    Regular ray intersection tests                              441785384
+    Ray-Triangle intersection tests              362008496 /   3165469782 (0.11x)
+  Kd-Tree
+    Nodes visited                                              8961771246
+    Nodes tests per ray                                             7.532 avg [range 0 - 911]
+    Nodes visited per ray                                           20.285 avg [range 6 - 554]
+  Memory
+    Film pixels                                                     26.17 MiB
+    Light BVH                                                        0.07 kB
+    Primitives                                                       1.02 MiB
+    Redundant vertex and index buffers                             587.90 kB
+    Triangles                                                      520.03 kB
+    Unreported / unused                                             43.20 MiB
+  Scene
+    AreaLights                                                          1
+    Lights                                                              1
+    Materials                                                           5
