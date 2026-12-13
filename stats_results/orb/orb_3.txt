@@ -1,0 +1,34 @@
+LookAt 0.4 0.1 -0.4
+Statistics:
+  BVH
+    Interior nodes                                                 553877
+    Leaf nodes                                                     553878
+    Nodes visited                                               241472845
+    Nodes tests per ray                                             3.364 avg [range 0 - 412]
+    Nodes visited per ray                                           55.614 avg [range 1 - 777]
+    Primitives per leaf node                        597810 /       553878 (1.08x)
+  Geometry
+    Buffer cache hits                                    2 /           24 (8.33%)
+    Triangles per mesh                              597812 /            8 (74726.50x)
+  Integrator
+    Camera rays traced                                            1440000
+    Surface interactions                                          1965063
+  Intersections
+    Regular ray intersection tests                                4341937
+    Ray-Triangle intersection tests                2246058 /     14607145 (0.15x)
+  Memory
+    BVH                                                             38.37 MiB
+    Film pixels                                                     76.90 MiB
+    Image maps                                                       1.33 MiB
+    Light BVH                                                        0.14 kB
+    Measured BRDF data                                              22.18 MiB
+    Primitives                                                       9.12 MiB
+    Redundant vertex and index buffers                               0.07 kB
+    Tokenizer buffers                                                9.29 MiB
+    Triangles                                                        4.56 MiB
+    Unreported / unused                                            164.26 MiB
+  Scene
+    AreaLights                                                          2
+    Lights                                                              2
+    Materials                                                           5
+    Textures                                                            6
